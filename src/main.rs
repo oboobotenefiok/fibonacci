@@ -1,5 +1,3 @@
-/*As at the time of publishing this(Monday: May 11th, 2026), I don't know how to handle bigInt in Rust that much... I don't want to use usize(architecture) as I don't also understand it deeply. The program panicked when I tried very large numbers with it. I may rewrite this in future.*/
-
 fn fibonacci() {
     println!("Please type in your number");
     let nth = get_nth();
